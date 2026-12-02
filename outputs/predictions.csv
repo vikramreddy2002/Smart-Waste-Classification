@@ -1,0 +1,5 @@
+timestamp,category,confidence_percent,source
+2026-10-13T23:40:37,plastic,94.62,upload
+2026-10-13T23:45:25,paper,82.15,webcam
+2026-10-14T13:41:56,plastic,94.62,upload
+2026-10-14T13:47:24,paper,76.11,webcam
